@@ -1,0 +1,25 @@
+{
+  "name": "Kibeti — Daftari la Mahesabu",
+  "short_name": "Kibeti",
+  "description": "Andika mapato na matumizi ya biashara yako kwa Kiswahili, hata bila intaneti.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B2E33",
+  "theme_color": "#0B2E33",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
